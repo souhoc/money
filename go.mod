@@ -1,4 +1,4 @@
-module money
+module github.com/souhoc/money
 
 go 1.24.5
 
